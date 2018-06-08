@@ -1,2 +1,2 @@
 ## 1.0release
-link:[git](https://github.com/NiX-Team/autoMapping.git)
+link:[https://github.com/NiX-Team/autoMapping.git](https://github.com/NiX-Team/autoMapping.git)
