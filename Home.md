@@ -1,5 +1,5 @@
 ## 1.0release
-link:[https://github.com/NiX-Team/autoMapping.git](https://github.com/NiX-Team/autoMapping.git)
+link:[https://github.com/NiX-Team/autoMapping.git](https://github.com/NiX-Team/autoMapping.git)<br/>
 分支：release1.0
 ## 1.1计划
 1. 将项目路径改为自动识别，就不需要配置项目路径
